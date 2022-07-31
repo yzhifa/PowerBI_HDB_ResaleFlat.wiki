@@ -6,3 +6,6 @@ For more information about the dataset, see [here](https://data.gov.sg/dataset/r
 
 Further, the location of the records are obtain from [OneMap](https://www.onemap.gov.sg/docs/) for the pinning of the location into a map visuals.
 
+
+WARNING: Refreshing of the Power BI can be slow due to the collation of the location from OneMap.
+
